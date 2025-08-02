@@ -73,6 +73,26 @@ fun HomeScreen(navController: NavHostController) {
         ) {
             Text("Go to Details")
         }
+
+        Spacer(modifier = Modifier.height(32.dp))
+
+        Button(
+            onClick = {
+
+                navController.navigate(Screen.ApiCall.route)
+            }
+        ) {
+            Text("Go to Api Call")
+        }
+        Spacer(modifier = Modifier.height(32.dp))
+
+        Button(
+            onClick = {
+                navController.navigate(Screen.GetSpecificData.route)
+            }
+        ) {
+            Text("Go to Specific Data")
+        }
     }
 }
 @Composable
